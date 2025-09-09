@@ -1,0 +1,38 @@
+﻿@{
+    ViewBag.Title = "New Request - EduPay Systems";
+}
+
+<!-- Link to the stylesheet -->
+<link rel="stylesheet" href="~/css/NewRequest.css" />
+
+<!-- Import Navbar -->
+<partial name="_Navigation" />
+
+<!-- Claim Submission Form -->
+<div class="request-container">
+    <h2>Submit a New Claim</h2>
+    <form enctype="multipart/form-data">
+        <!-- Claim Title -->
+        <label for="claimTitle">Claim Title</label>
+        <input type="text" id="claimTitle" placeholder="e.g. September Teaching Hours" required />
+
+        <!-- Hours Worked -->
+        <label for="hours">Hours Worked</label>
+        <input type="number" id="hours" placeholder="Enter number of hours" required />
+
+        <!-- Hourly Rate -->
+        <label for="rate">Hourly Rate</label>
+        <input type="number" id="rate" placeholder="Enter hourly rate" required />
+
+        <!-- Additional Notes -->
+        <label for="notes">Additional Notes</label>
+        <textarea id="notes" placeholder="Any extra details..."></textarea>
+
+        <!-- File Upload -->
+        <label for="document">Upload Supporting Document</label>
+        <input type="file" id="document" accept=".pdf,.docx,.xlsx" />
+
+        <!-- Submit Button -->
+        <button type="submit" class="btn-submit">Submit Claim</button>
+    </form>
+</div>

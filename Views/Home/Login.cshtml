@@ -1,0 +1,37 @@
+﻿@{
+    ViewBag.Title = "Login - EduPay Systems";
+}
+
+<!-- Link to stylesheets -->
+<link rel="stylesheet" href="~/css/_Navigation.css" />
+<link rel="stylesheet" href="~/css/Login.css" />
+
+<!-- Navbar -->
+@await Html.PartialAsync("_Navigation")
+
+<!-- Login Form -->
+<div class="login-container">
+    <h2>Login</h2>
+    <form>
+        <label>Email</label>
+        <input type="email" placeholder="Enter your email" required />
+
+        <label>Password</label>
+        <input type="password" placeholder="Enter your password" required />
+
+        <label>Login as:</label>
+        <select required>
+            <option value="">-- Select Role --</option>
+            <option value="Admin">Admin</option>
+            <option value="lecturer">Lecturer</option>
+            <option value="hr">HR</option>
+        </select>
+
+        <button type="submit" class="btn-login">Login</button>
+    </form>
+
+    <p>
+        Don’t have an account?
+        <a href="@Url.Action("Signup", "Home")">Sign Up</a>
+    </p>
+</div>

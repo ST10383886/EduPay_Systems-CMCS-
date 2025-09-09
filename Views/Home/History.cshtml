@@ -1,0 +1,99 @@
+﻿@{
+    ViewBag.Title = "History - EduPay Systems";
+}
+
+<!-- Link to CSS -->
+<link rel="stylesheet" href="~/css/History.css" />
+
+<partial name="_Navigation" />
+
+<div class="history-container">
+    <h2>Claim History</h2>
+
+    <table class="history-table">
+        <thead>
+            <tr>
+                <th>Claim ID</th>
+                <th>Title</th>
+                <th>Date</th>
+                <th>Hours</th>
+                <th>Status</th>
+                <th>Remarks</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td>012</td>
+                <td>Aug Teaching</td>
+                <td>2025-08-03</td>
+                <td>22</td>
+                <td class="approved">Approved</td>
+                <td>Processed</td>
+            </tr>
+            <tr>
+                <td>011</td>
+                <td>July Moderation</td>
+                <td>2025-07-29</td>
+                <td>15</td>
+                <td class="rejected">Rejected</td>
+                <td>Insufficient hours</td>
+            </tr>
+            <tr>
+                <td>010</td>
+                <td>Jan Lecture</td>
+                <td>2025-01-20</td>
+                <td>40</td>
+                <td class="approved">Approved</td>
+                <td>Processed</td>
+            </tr>
+            <tr>
+                <td>009</td>
+                <td>June Supervision</td>
+                <td>2025-06-18</td>
+                <td>18</td>
+                <td class="pending">Pending</td>
+                <td>Awaiting review</td>
+            </tr>
+            <tr>
+                <td>008</td>
+                <td>May Marking</td>
+                <td>2025-05-12</td>
+                <td>25</td>
+                <td class="approved">Approved</td>
+                <td>Processed</td>
+            </tr>
+            <tr>
+                <td>007</td>
+                <td>April Consultation</td>
+                <td>2025-04-07</td>
+                <td>12</td>
+                <td class="rejected">Rejected</td>
+                <td>Exceeded quota</td>
+            </tr>
+            <tr>
+                <td>006</td>
+                <td>March Invigilation</td>
+                <td>2025-03-22</td>
+                <td>10</td>
+                <td class="approved">Approved</td>
+                <td>Processed</td>
+            </tr>
+            <tr>
+                <td>005</td>
+                <td>Feb Lecture</td>
+                <td>2025-02-11</td>
+                <td>35</td>
+                <td class="approved">Approved</td>
+                <td>Processed</td>
+            </tr>
+            <tr>
+                <td>004</td>
+                <td>Jan Moderation</td>
+                <td>2025-01-05</td>
+                <td>20</td>
+                <td class="pending">Pending</td>
+                <td>Under review</td>
+            </tr>
+        </tbody>
+    </table>
+</div>

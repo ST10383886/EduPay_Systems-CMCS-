@@ -1,0 +1,93 @@
+﻿/* === Global Reset === */
+body {
+    font-family: 'Segoe UI', sans-serif;
+    margin: 0;
+    padding: 0;
+    background: #fefbe9;
+    color: #333;
+}
+
+.container {
+    max-width: 1100px;
+    margin: 50px auto;
+    padding: 40px 25px;
+    border-radius: 12px;
+    background: white;
+    box-shadow: 0 4px 14px rgba(0,0,0,0.08);
+    text-align: center;
+    animation: fadeIn 1.5s ease;
+}
+
+    /* === Section Titles === */
+    .container h2 {
+        font-size: 1.9rem;
+        margin-bottom: 20px;
+        color: #2d6a4f;
+        font-weight: bold;
+    }
+
+/* === About === */
+.about p {
+    max-width: 750px;
+    margin: auto;
+    line-height: 1.6;
+    font-size: 1.05rem;
+}
+
+/* === Features === */
+.features .feature-box {
+    display: inline-block;
+    width: 280px;
+    margin: 12px;
+    padding: 25px;
+    background: #fefefe;
+    border-radius: 12px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.07);
+    transition: transform 0.3s ease, background 0.3s ease;
+}
+
+    .features .feature-box:hover {
+        transform: translateY(-6px);
+        background: #e9f5db;
+    }
+
+/* === Steps === */
+.steps .step {
+    display: inline-block;
+    width: 250px;
+    margin: 12px;
+    padding: 25px;
+    background: #fff; /* White instead of yellow */
+    border-radius: 12px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.07);
+    transition: transform 0.3s ease, background 0.3s ease;
+}
+
+    .steps .step:hover {
+        transform: scale(1.05);
+        background: #d8f3dc; /* light green highlight */
+    }
+
+/* === Footer === */
+footer {
+    background: #333333; /* Dark grey */
+    color: #f1f1f1; /* Light text for contrast */
+    text-align: center;
+    padding: 18px 10px;
+    font-size: 0.9rem;
+    margin-top: 40px;
+}
+
+
+/* === Animations === */
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}

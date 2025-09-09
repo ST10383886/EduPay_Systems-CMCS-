@@ -1,0 +1,101 @@
+﻿/* === Global Font & Body === */
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    color: #333;
+    background: #fefbe9;
+    margin: 0;
+    padding: 0;
+}
+
+/* === History Container === */
+.history-container {
+    max-width: 1100px;
+    margin: 40px auto;
+    background: #f9fafb;
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+}
+
+    .history-container h2 {
+        text-align: center;
+        margin-bottom: 30px;
+        color: #222;
+        font-size: 26px;
+        font-weight: 600;
+    }
+
+/* === Table Card === */
+.table-card {
+    background: white;
+    border-radius: 12px;
+    box-shadow: 0px 4px 15px rgba(0,0,0,0.1);
+    overflow-x: auto;
+}
+
+/* === History Table === */
+.history-table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 15px;
+    min-width: 700px;
+}
+
+    .history-table th {
+        background: #444;
+        color: white;
+        padding: 14px;
+        text-align: left;
+        font-weight: 600;
+        letter-spacing: 0.5px;
+    }
+
+    .history-table td {
+        padding: 12px;
+        border-bottom: 1px solid #eee;
+        color: #333;
+        vertical-align: middle;
+    }
+
+    .history-table tr:nth-child(even) {
+        background: #f8f8f8;
+    }
+
+    .history-table tr:hover {
+        background: #f1f1f1;
+        transition: background 0.3s ease;
+    }
+
+/* === Status Badges === */
+.badge {
+    padding: 6px 14px;
+    border-radius: 20px;
+    font-size: 13px;
+    font-weight: bold;
+    display: inline-block;
+    text-align: center;
+    min-width: 75px;
+}
+
+    .badge.approved {
+        background: #d4f8e8;
+        color: #1b7948;
+    }
+
+    .badge.pending {
+        background: #fff4d1;
+        color: #a87e00;
+    }
+
+    .badge.rejected {
+        background: #fcd8d8;
+        color: #c62828;
+    }
+
+/* === Responsive Table === */
+@media screen and (max-width: 768px) {
+    .history-table th, .history-table td {
+        padding: 10px;
+        font-size: 14px;
+    }
+}

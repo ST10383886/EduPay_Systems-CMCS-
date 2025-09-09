@@ -1,0 +1,75 @@
+﻿body {
+    font-family: 'Segoe UI', sans-serif;
+    background: #fefbe9;
+    margin: 0;
+    padding: 0;
+    color: #333;
+}
+
+.request-container {
+    width: 600px;
+    margin: 60px auto;
+    padding: 35px;
+    background: white;
+    border-radius: 10px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+    animation: fadeIn 1.5s ease;
+}
+
+    .request-container h2 {
+        text-align: center;
+        margin-bottom: 30px;
+    }
+
+form label {
+    display: block;
+    margin-bottom: 6px;
+    font-weight: bold;
+}
+
+form input, form textarea, form select {
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 18px;
+    border-radius: 6px;
+    border: 1px solid #ccc;
+    transition: border-color 0.3s ease;
+}
+
+    form input:focus, form textarea:focus {
+        border-color: #f6c453;
+        outline: none;
+    }
+
+form textarea {
+    resize: vertical;
+    min-height: 100px;
+}
+
+.btn-submit {
+    width: 100%;
+    background: #f6c453;
+    color: #333;
+    padding: 12px;
+    border: none;
+    border-radius: 6px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background 0.3s ease;
+}
+
+    .btn-submit:hover {
+        background: lightgreen;
+    }
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(30px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}

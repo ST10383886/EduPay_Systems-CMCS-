@@ -1,0 +1,57 @@
+﻿@{
+    ViewBag.Title = "Home - EduPay Systems";
+}
+
+<!-- Link to stylesheets -->
+<link rel="stylesheet" href="~/css/Index.css" />
+
+<!-- Navbar -->
+@await Html.PartialAsync("_Navigation")
+
+<!-- About -->
+<section class="container about">
+    <h2>About EduPay Systems</h2>
+    <p>
+        EduPay Systems helps lecturers submit claims quickly while HR verifies
+        and approves them in a transparent and easy-to-use platform.
+    </p>
+</section>
+
+<!-- Features -->
+<section class="container features">
+    <h2>Our Features</h2>
+    <div class="feature-box">
+        <h3>Online Claim Submission</h3>
+        <p>Lecturers can easily upload their claim details and documents.</p>
+    </div>
+    <div class="feature-box">
+        <h3>Claim Tracking</h3>
+        <p>Track your claim status in real time from submission to approval.</p>
+    </div>
+    <div class="feature-box">
+        <h3>HR Approval</h3>
+        <p>HR can verify and approve claims with a single click.</p>
+    </div>
+</section>
+
+<!-- Steps -->
+<section class="container steps">
+    <h2>How It Works</h2>
+    <div class="step">
+        <h3>1. Sign Up</h3>
+        <p>Create your Lecturer or HR account in seconds.</p>
+    </div>
+    <div class="step">
+        <h3>2. Submit Claim</h3>
+        <p>Enter hours worked, upload supporting documents & submit.</p>
+    </div>
+    <div class="step">
+        <h3>3. Track & Approve</h3>
+        <p>Follow the progress until the claim is settled.</p>
+    </div>
+</section>
+
+<!-- Footer -->
+<footer>
+    <p>&copy; @DateTime.Now.Year EduPay Systems. All rights reserved.</p>
+</footer>

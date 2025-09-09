@@ -1,0 +1,22 @@
+﻿@* _Navigation.cshtml *@
+
+<!-- Link the navbar-specific stylesheet -->
+<link rel="stylesheet" href="~/css/Navigation.css" />
+
+<nav class="navbar">
+    <div class="navbar-left">
+        <h1 class="logo">EduPay Systems</h1>
+    </div>
+
+    <div class="navbar-right">
+        <ul class="nav-links">
+            <li><a asp-controller="Home" asp-action="Index">Home</a></li>
+            <li><a asp-controller="Home" asp-action="NewRequest">Submit Claim</a></li>
+            <li><a asp-controller="Home" asp-action="TrackStatus">Track Status</a></li>
+            <li><a asp-controller="Home" asp-action="AdminDashboard">Admin Dashboard</a></li>
+            <li><a asp-controller="Home" asp-action="History">History</a></li>
+            <li><a asp-controller="Home" asp-action="Login">Login</a></li>
+            <li><a asp-controller="Home" asp-action="Signup">Sign - up</a></li>
+        </ul>
+    </div>
+</nav>

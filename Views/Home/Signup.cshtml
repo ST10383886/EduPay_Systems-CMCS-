@@ -1,0 +1,43 @@
+﻿@{
+    ViewBag.Title = "Signup - EduPay Systems";
+}
+
+<!-- Link to stylesheets -->
+<link rel="stylesheet" href="~/css/_Navigation.css" />
+<link rel="stylesheet" href="~/css/Signup.css" />
+
+<!-- Navbar -->
+@await Html.PartialAsync("_Navigation")
+
+<!-- Signup Form -->
+<div class="signup-container">
+    <h2>Create Your Account</h2>
+    <form>
+        <label>Full Name</label>
+        <input type="text" placeholder="Enter your full name" required />
+
+        <label>Email</label>
+        <input type="email" placeholder="Enter your email" required />
+
+        <label>Password</label>
+        <input type="password" placeholder="Create a password" required />
+
+        <label>Confirm Password</label>
+        <input type="password" placeholder="Re-enter your password" required />
+
+        <label>Register as:</label>
+        <select required>
+            <option value="">-- Select Role --</option>
+            <option value="Admin">Admin</option>
+            <option value="lecturer">Lecturer</option>
+            <option value="hr">HR</option>
+        </select>
+
+        <button type="submit" class="btn-signup">Sign Up</button>
+    </form>
+
+    <p>
+        Already have an account?
+        <a href="@Url.Action("Login", "Home")">Login</a>
+    </p>
+</div>

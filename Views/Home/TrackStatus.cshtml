@@ -1,0 +1,103 @@
+﻿@{
+    ViewBag.Title = "Track Status - EduPay Systems";
+}
+
+<!-- Link to the stylesheet -->
+<link rel="stylesheet" href="~/css/TrackStatus.css" />
+
+<!-- Import Navbar -->
+<partial name="_Navigation" />
+
+<!-- Claims Tracking Section -->
+<div class="track-container">
+    <h2> Track Your Claims</h2>
+
+    <div class="table-card">
+        <table class="claims-table">
+            <thead>
+                <tr>
+                    <th>Claim ID</th>
+                    <th>Title</th>
+                    <th>Date Submitted</th>
+                    <th>Hours Worked</th>
+                    <th>Status</th>
+                    <th>Remarks</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>009</td>
+                    <td>September Teaching Hours</td>
+                    <td>2025-09-01</td>
+                    <td>20</td>
+                    <td><span class="badge pending"> Pending</span></td>
+                    <td>Awaiting HR approval</td>
+                </tr>
+                <tr>
+                    <td>008</td>
+                    <td>August Revision Hours</td>
+                    <td>2025-08-25</td>
+                    <td>15</td>
+                    <td><span class="badge approved"> Approved</span></td>
+                    <td>Payment scheduled</td>
+                </tr>
+                <tr>
+                    <td>007</td>
+                    <td>August Lecture Prep</td>
+                    <td>2025-08-18</td>
+                    <td>12</td>
+                    <td><span class="badge rejected"> Rejected</span></td>
+                    <td>Duplicate submission</td>
+                </tr>
+                <tr>
+                    <td>006</td>
+                    <td>July Exam Invigilation</td>
+                    <td>2025-07-30</td>
+                    <td>18</td>
+                    <td><span class="badge approved"> Approved</span></td>
+                    <td>Processed</td>
+                </tr>
+                <tr>
+                    <td>005</td>
+                    <td>July Marking Hours</td>
+                    <td>2025-07-20</td>
+                    <td>25</td>
+                    <td><span class="badge pending"> Pending</span></td>
+                    <td>Awaiting manager sign-off</td>
+                </tr>
+                <tr>
+                    <td>004</td>
+                    <td>June Consultation</td>
+                    <td>2025-06-15</td>
+                    <td>10</td>
+                    <td><span class="badge approved"> Approved</span></td>
+                    <td>Payment completed</td>
+                </tr>
+                <tr>
+                    <td>003</td>
+                    <td>June Moderation</td>
+                    <td>2025-06-05</td>
+                    <td>14</td>
+                    <td><span class="badge rejected"> Rejected</span></td>
+                    <td>Exceeded max hours</td>
+                </tr>
+                <tr>
+                    <td>002</td>
+                    <td>May Extra Classes</td>
+                    <td>2025-05-25</td>
+                    <td>22</td>
+                    <td><span class="badge approved"> Approved</span></td>
+                    <td>Processed</td>
+                </tr>
+                <tr>
+                    <td>001</td>
+                    <td>May Supervision</td>
+                    <td>2025-05-10</td>
+                    <td>16</td>
+                    <td><span class="badge approved"> Approved</span></td>
+                    <td>Processed</td>
+                </tr>
+            </tbody>
+        </table>
+    </div>
+</div>

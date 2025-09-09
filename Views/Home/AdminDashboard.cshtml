@@ -1,0 +1,40 @@
+﻿@{
+    ViewBag.Title = "Admin Dashboard - EduPay Systems";
+}
+
+<!-- Link to CSS -->
+<link rel="stylesheet" href="~/css/AdminDashboard.css" />
+
+<partial name="_Navigation" />
+
+<div class="dashboard-container">
+    <h2>Admin Dashboard</h2>
+
+    <div class="stats-grid">
+        <div class="stat-card total-claims">
+            <h3>Total Claims</h3>
+            <p>126</p>
+        </div>
+        <div class="stat-card pending-claims">
+            <h3>Pending</h3>
+            <p>34</p>
+        </div>
+        <div class="stat-card approved-claims">
+            <h3>Approved</h3>
+            <p>75</p>
+        </div>
+        <div class="stat-card rejected-claims">
+            <h3>Rejected</h3>
+            <p>17</p>
+        </div>
+    </div>
+
+    <div class="manage-section">
+        <h3>Quick Actions</h3>
+        <ul>
+            <li><a href="#">Review Pending Claims</a></li>
+            <li><a href="#">Manage Users</a></li>
+            <li><a href="#">Download Monthly Report</a></li>
+        </ul>
+    </div>
+</div>
